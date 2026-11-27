@@ -1,0 +1,16 @@
+[workspace]
+authors = ["James Parkes <jp4g20@soton.ac.uk>"]
+channels = ["conda-forge"]
+name = "bef-underwater-caves"
+platforms = ["win-64"]
+version = "0.1.0"
+
+[tasks]
+download-data = "python scripts/download_data.py"
+
+[dependencies]
+numpy = ">=2.5.5,<3"
+scipy = ">=1.18.1,<2"
+
+[pypi-dependencies]
+beta-evidence-fields = { git = "https://github.com/Jampar/beta-evidence-fields.git" }
