@@ -1,4 +1,4 @@
-# bef-underwater-caves
+# Evaluating Beta Evidence Fields with Underwater Cave Sonar
 
 Real-world evaluation of **Beta Evidence Fields (BEFs)** using AUV sonar data from the [Underwater Caves Sonar and Vision Data Set](https://cirs.udg.edu/caves-dataset/).
 
